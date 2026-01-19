@@ -1,0 +1,81 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>M. Vijishalini | Portfolio</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        .hero {
+            background-color: #333;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero img {
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .about-section {
+            padding: 50px 20px;
+            background-color: #f8f9fa;
+        }
+        .about-section img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .btn-primary {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">Online Portfolio</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">About Me</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Skills</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Testimonial</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>M. VIJISHALINI</h1>
+    <p>Hi, I am a passionate Computer Science Engineering student. I enjoy learning web development and building creative digital experiences.</p>
+    <a href="#" class="btn btn-primary">Hire Me</a>
+    <div class="mt-4">
+        <img src="{% static 'portfolio/vijishalini.jpg' %}" alt="Vijishalini Profile" width="150">
+" alt="Vijishalini Profile" width="150">
+    </div>
+</div>
+
+<!-- About Section -->
+<div class="about-section container">
+    <div class="row">
+        <div class="col-md-4">
+            <img src="{% static 'images/vijishalini.jpg' %}" alt="About Me">
+        </div>
+        <div class="col-md-8">
+            <h2>About Me</h2>
+            <p>I am M. Vijishalini, currently pursuing B.E. in Computer Science and Engineering at Annamalai University.</p>
+            <p>As a dedicated and enthusiastic student, I have a strong interest in web development and software technologies. I have experience working on Django-based web applications and Python programming.</p>
+            <p>I am looking forward to opportunities where I can apply my knowledge, improve my skills, and contribute to real-world projects.</p>
+            <a href="{% static 'images/resume.pdf' %}" class="btn btn-primary" download>Download Resume</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
